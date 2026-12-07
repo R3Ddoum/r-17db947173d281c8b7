@@ -1,0 +1,96 @@
+fr	expression	EXPRESSION	3ce4ea5deba5.tsv	100
+fr	proverbe	PROVERBE	d854feda7403.tsv	100
+fr	dicton	DICTON	11dd628a57d2.tsv	101
+fr	citation	CITATION	cbdf49fb7f25.tsv	101
+fr	avant_et_apres	AVANT ET APRÈS	bec8fe9598de.tsv	103
+fr	objet	OBJET	0f5088617366.tsv	103
+fr	a_la_maison	À LA MAISON	40c0aeef52a3.tsv	102
+fr	en_cuisine	EN CUISINE	a3017be7d204.tsv	100
+fr	lieu	LIEU	22daba084936.tsv	100
+fr	metier	MÉTIER	b58f4e479bff.tsv	103
+fr	en_vacances	EN VACANCES	a4c412e3507d.tsv	100
+fr	personnage_celebre	PERSONNAGE CÉLÈBRE	fed6fa86fda2.tsv	102
+fr	titre_de_film	TITRE DE FILM	e23063f7c261.tsv	100
+fr	film_de_louis_de_funes	FILM DE LOUIS DE FUNÈS	53ebe13f46c1.tsv	115
+fr	titre_de_chanson	TITRE DE CHANSON	b1243e5b938d.tsv	100
+fr	emission_de_tele	ÉMISSION DE TÉLÉ	87c413cde8bc.tsv	100
+fr	serie_tele	SÉRIE TÉLÉ	7a07516785b4.tsv	100
+fr	titre_de_livre	TITRE DE LIVRE	9f2b535f48bb.tsv	100
+fr	en_ville	EN VILLE	b4381d6a5ca1.tsv	101
+fr	en_voyage	EN VOYAGE	51c7f6986f3d.tsv	102
+fr	en_famille	EN FAMILLE	6527d95c1fb6.tsv	100
+fr	en_classe	EN CLASSE	f8ce11f24757.tsv	102
+fr	en_musique	EN MUSIQUE	33b32b9ea66f.tsv	101
+fr	en_forme	EN FORME	bd9b6a6dc67b.tsv	102
+fr	en_fete	EN FÊTE	2ab2937f0631.tsv	100
+fr	en_hiver	EN HIVER	cfa3fc21ead6.tsv	100
+fr	en_coulisses	EN COULISSES	270a14a94d3e.tsv	103
+fr	au_bureau	AU BUREAU	bb13c73742ae.tsv	101
+fr	en_couple	EN COUPLE	d0126031804c.tsv	101
+fr	artiste	ARTISTE	bca213060f06.tsv	100
+fr	film_navet	FILM NAVET	a7eeee3e382d.tsv	100
+fr	comedie_musicale	COMÉDIE MUSICALE	860c1f455c98.tsv	100
+fr	phrase_du_livre	PHRASE DU LIVRE	a502c483c092.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	abfbdd8725cb.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	93cc39ae8f37.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	b185c0c8e6b9.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	e88990b9e248.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	3299a427f064.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	d0176244b2cd.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	d0d7d0d8aeda.tsv	176
+fr	replique_de_film	RÉPLIQUE DE FILM	9cfdc079b33e.tsv	105
+fr	vieux_film_francais	VIEUX FILM FRANÇAIS	e10673d467a0.tsv	118
+fr	film_hollywoodien	FILM HOLLYWOODIEN	ce530b7e7032.tsv	112
+fr	blague	BLAGUE	ac584934c0fa.tsv	128
+fr	le_saviez_vous	LE SAVIEZ-VOUS	bc08605f79d3.tsv	100
+fr	filmographie	FILMOGRAPHIE	be232140e969.tsv	383
+fr	filmographie	FILMOGRAPHIE	7d18cbb97bea.tsv	383
+fr	filmographie	FILMOGRAPHIE	df45ffded2c8.tsv	383
+fr	filmographie	FILMOGRAPHIE	41fc2ec21a34.tsv	383
+fr	filmographie	FILMOGRAPHIE	ce3075b289e0.tsv	383
+fr	filmographie	FILMOGRAPHIE	687f0e1fefd7.tsv	383
+fr	filmographie	FILMOGRAPHIE	3a1635793715.tsv	383
+fr	filmographie	FILMOGRAPHIE	97446f22fe83.tsv	378
+fr	films_d_horreur	FILMS D'HORREUR	f003af0260d4.tsv	115
+fr	dans_les_transports	DANS LES TRANSPORTS	f83e83121af5.tsv	110
+fr	film_d_animation	FILM D'ANIMATION	fb275f0a8ba3.tsv	88
+fr	manga	MANGA	fbe9fcddb889.tsv	78
+fr	geek	GEEK	cf8036f9d3cf.tsv	96
+fr	au_supermarche	AU SUPERMARCHÉ	d08a921ecd58.tsv	150
+fr	au_supermarche	AU SUPERMARCHÉ	6481d9e961e3.tsv	150
+fr	sport	SPORT	ffb492569331.tsv	150
+fr	sport	SPORT	0ea7b46b2fb8.tsv	147
+fr	animal	ANIMAL	be6d3aaf6d88.tsv	150
+fr	animal	ANIMAL	3e3835030430.tsv	150
+fr	dans_le_jardin	DANS LE JARDIN	1a580a81faaa.tsv	150
+fr	dans_le_jardin	DANS LE JARDIN	03e6fe68aa7a.tsv	150
+fr	paroles_de_chanson	PAROLES DE CHANSON	a1a2a7ab2263.tsv	150
+fr	paroles_de_chanson	PAROLES DE CHANSON	adf5959069b3.tsv	91
+fr	slogan_publicitaire	SLOGAN PUBLICITAIRE	04def292fc5f.tsv	43
+fr	jeu_de_societe	JEU DE SOCIÉTÉ	776116815de8.tsv	137
+fr	conte_et_legende	CONTE ET LÉGENDE	69e51c7ee3ef.tsv	150
+fr	conte_et_legende	CONTE ET LÉGENDE	addacc4e936f.tsv	108
+fr	specialite_culinaire	SPÉCIALITÉ CULINAIRE	2656efb711aa.tsv	150
+fr	specialite_culinaire	SPÉCIALITÉ CULINAIRE	e9fbae27f4d1.tsv	150
+fr	specialite_culinaire	SPÉCIALITÉ CULINAIRE	069ed1d0a557.tsv	15
+fr	invention	INVENTION	6b61267cae24.tsv	150
+fr	invention	INVENTION	4a233bda3c1c.tsv	138
+fr	dans_la_salle_de_bain	DANS LA SALLE DE BAIN	81f2bfc8ef03.tsv	150
+fr	dans_la_salle_de_bain	DANS LA SALLE DE BAIN	a8103619ffb1.tsv	131
+fr	super_heros	SUPER-HÉROS	d28157fd4787.tsv	150
+fr	super_heros	SUPER-HÉROS	f987495d5104.tsv	143
+fr	dessin_anime	DESSIN ANIMÉ	06a3f2bd8aab.tsv	150
+fr	dessin_anime	DESSIN ANIMÉ	d6e653d66fb2.tsv	150
+fr	dessin_anime	DESSIN ANIMÉ	c116f5972be9.tsv	81
+fr	expression_belge	EXPRESSION BELGE	53d143171982.tsv	150
+fr	expression_belge	EXPRESSION BELGE	6ccc3bd6bf9d.tsv	150
+fr	expression_belge	EXPRESSION BELGE	d842c693d5bb.tsv	1
+fr	epoque_et_histoire	ÉPOQUE ET HISTOIRE	36271622b34e.tsv	150
+fr	epoque_et_histoire	ÉPOQUE ET HISTOIRE	0f87b0894dc0.tsv	150
+fr	epoque_et_histoire	ÉPOQUE ET HISTOIRE	82261341cf20.tsv	129
+fr	bande_dessinee	BANDE DESSINÉE	4190605d3220.tsv	150
+fr	bande_dessinee	BANDE DESSINÉE	f27f10818835.tsv	150
+fr	bande_dessinee	BANDE DESSINÉE	1be272387103.tsv	111
+fr	dans_l_espace	DANS L'ESPACE	30932bfe099c.tsv	150
+fr	dans_l_espace	DANS L'ESPACE	217f84faf23d.tsv	150
+fr	dans_l_espace	DANS L'ESPACE	cf106e6ca2a1.tsv	81
