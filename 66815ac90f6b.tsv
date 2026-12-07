@@ -1,35 +1,80 @@
-fr	expression	EXPRESSION	3ce4ea5deba5.tsv	100
-fr	proverbe	PROVERBE	d854feda7403.tsv	100
-fr	dicton	DICTON	11dd628a57d2.tsv	101
+fr	expression	EXPRESSION	3ce4ea5deba5.tsv	150
+fr	expression	EXPRESSION	3c73bad80696.tsv	150
+fr	expression	EXPRESSION	831102111220.tsv	45
+fr	proverbe	PROVERBE	d854feda7403.tsv	150
+fr	proverbe	PROVERBE	cc1d2da93cff.tsv	125
+fr	dicton	DICTON	11dd628a57d2.tsv	120
 fr	citation	CITATION	cbdf49fb7f25.tsv	101
-fr	avant_et_apres	AVANT ET APRÈS	bec8fe9598de.tsv	103
-fr	objet	OBJET	0f5088617366.tsv	103
-fr	a_la_maison	À LA MAISON	40c0aeef52a3.tsv	102
-fr	en_cuisine	EN CUISINE	a3017be7d204.tsv	100
-fr	lieu	LIEU	22daba084936.tsv	100
-fr	metier	MÉTIER	b58f4e479bff.tsv	103
-fr	en_vacances	EN VACANCES	a4c412e3507d.tsv	100
-fr	personnage_celebre	PERSONNAGE CÉLÈBRE	fed6fa86fda2.tsv	102
-fr	titre_de_film	TITRE DE FILM	e23063f7c261.tsv	100
-fr	film_de_louis_de_funes	FILM DE LOUIS DE FUNÈS	53ebe13f46c1.tsv	115
-fr	titre_de_chanson	TITRE DE CHANSON	b1243e5b938d.tsv	100
-fr	emission_de_tele	ÉMISSION DE TÉLÉ	87c413cde8bc.tsv	100
-fr	serie_tele	SÉRIE TÉLÉ	7a07516785b4.tsv	100
-fr	titre_de_livre	TITRE DE LIVRE	9f2b535f48bb.tsv	100
-fr	en_ville	EN VILLE	b4381d6a5ca1.tsv	101
-fr	en_voyage	EN VOYAGE	51c7f6986f3d.tsv	102
-fr	en_famille	EN FAMILLE	6527d95c1fb6.tsv	100
-fr	en_classe	EN CLASSE	f8ce11f24757.tsv	102
-fr	en_musique	EN MUSIQUE	33b32b9ea66f.tsv	101
-fr	en_forme	EN FORME	bd9b6a6dc67b.tsv	102
-fr	en_fete	EN FÊTE	2ab2937f0631.tsv	100
-fr	en_hiver	EN HIVER	cfa3fc21ead6.tsv	100
-fr	en_coulisses	EN COULISSES	270a14a94d3e.tsv	103
-fr	au_bureau	AU BUREAU	bb13c73742ae.tsv	101
-fr	en_couple	EN COUPLE	d0126031804c.tsv	101
-fr	artiste	ARTISTE	bca213060f06.tsv	100
-fr	film_navet	FILM NAVET	a7eeee3e382d.tsv	100
-fr	comedie_musicale	COMÉDIE MUSICALE	860c1f455c98.tsv	100
+fr	avant_et_apres	AVANT ET APRÈS	bec8fe9598de.tsv	150
+fr	avant_et_apres	AVANT ET APRÈS	16dec197a45b.tsv	150
+fr	avant_et_apres	AVANT ET APRÈS	a30c919d7d4d.tsv	23
+fr	objet	OBJET	0f5088617366.tsv	150
+fr	objet	OBJET	277b11f6171a.tsv	131
+fr	a_la_maison	À LA MAISON	40c0aeef52a3.tsv	150
+fr	a_la_maison	À LA MAISON	d09af77ed4b9.tsv	150
+fr	a_la_maison	À LA MAISON	cec7846efc5e.tsv	32
+fr	en_cuisine	EN CUISINE	a3017be7d204.tsv	150
+fr	en_cuisine	EN CUISINE	06e3ab2c7d46.tsv	150
+fr	en_cuisine	EN CUISINE	c2545c31af5b.tsv	30
+fr	lieu	LIEU	22daba084936.tsv	150
+fr	lieu	LIEU	4b493f549567.tsv	150
+fr	lieu	LIEU	37b0250d94f5.tsv	85
+fr	metier	MÉTIER	b58f4e479bff.tsv	150
+fr	metier	MÉTIER	86b88deaf623.tsv	139
+fr	en_vacances	EN VACANCES	a4c412e3507d.tsv	150
+fr	en_vacances	EN VACANCES	a2b5bba39aba.tsv	150
+fr	en_vacances	EN VACANCES	4fef19de09ab.tsv	29
+fr	personnage_celebre	PERSONNAGE CÉLÈBRE	fed6fa86fda2.tsv	150
+fr	personnage_celebre	PERSONNAGE CÉLÈBRE	02307d1bf290.tsv	150
+fr	personnage_celebre	PERSONNAGE CÉLÈBRE	b3fa659c0b85.tsv	68
+fr	titre_de_film	TITRE DE FILM	e23063f7c261.tsv	150
+fr	titre_de_film	TITRE DE FILM	5b7da6c988aa.tsv	149
+fr	film_de_louis_de_funes	FILM DE LOUIS DE FUNÈS	53ebe13f46c1.tsv	138
+fr	titre_de_chanson	TITRE DE CHANSON	b1243e5b938d.tsv	150
+fr	titre_de_chanson	TITRE DE CHANSON	aa0c8809780f.tsv	150
+fr	titre_de_chanson	TITRE DE CHANSON	2b066813b38f.tsv	150
+fr	titre_de_chanson	TITRE DE CHANSON	c19af0188aa7.tsv	99
+fr	emission_de_tele	ÉMISSION DE TÉLÉ	87c413cde8bc.tsv	150
+fr	emission_de_tele	ÉMISSION DE TÉLÉ	3356eaf271d2.tsv	20
+fr	serie_tele	SÉRIE TÉLÉ	7a07516785b4.tsv	150
+fr	serie_tele	SÉRIE TÉLÉ	78a0a83248a9.tsv	114
+fr	titre_de_livre	TITRE DE LIVRE	9f2b535f48bb.tsv	150
+fr	titre_de_livre	TITRE DE LIVRE	55399af19679.tsv	150
+fr	titre_de_livre	TITRE DE LIVRE	e38aceb281d2.tsv	127
+fr	en_ville	EN VILLE	b4381d6a5ca1.tsv	150
+fr	en_ville	EN VILLE	9984b898c0f4.tsv	150
+fr	en_ville	EN VILLE	6f61856498fe.tsv	29
+fr	en_voyage	EN VOYAGE	51c7f6986f3d.tsv	150
+fr	en_voyage	EN VOYAGE	092a51572bc6.tsv	150
+fr	en_voyage	EN VOYAGE	a0e96a06be55.tsv	26
+fr	en_famille	EN FAMILLE	6527d95c1fb6.tsv	150
+fr	en_famille	EN FAMILLE	8785832e85da.tsv	150
+fr	en_famille	EN FAMILLE	8379c9e035d4.tsv	24
+fr	en_classe	EN CLASSE	f8ce11f24757.tsv	150
+fr	en_classe	EN CLASSE	09efd8fc95e0.tsv	150
+fr	en_classe	EN CLASSE	74e8708e0abc.tsv	3
+fr	en_musique	EN MUSIQUE	33b32b9ea66f.tsv	150
+fr	en_musique	EN MUSIQUE	379e01d9e040.tsv	142
+fr	en_forme	EN FORME	bd9b6a6dc67b.tsv	150
+fr	en_forme	EN FORME	70ba50905adb.tsv	140
+fr	en_fete	EN FÊTE	2ab2937f0631.tsv	150
+fr	en_fete	EN FÊTE	29499ebc1974.tsv	129
+fr	en_hiver	EN HIVER	cfa3fc21ead6.tsv	150
+fr	en_hiver	EN HIVER	ca96fa31a2c7.tsv	139
+fr	en_coulisses	EN COULISSES	270a14a94d3e.tsv	150
+fr	en_coulisses	EN COULISSES	b5bf95e647bf.tsv	150
+fr	en_coulisses	EN COULISSES	c49f1e42f441.tsv	17
+fr	au_bureau	AU BUREAU	bb13c73742ae.tsv	150
+fr	au_bureau	AU BUREAU	d4776cf638c9.tsv	150
+fr	au_bureau	AU BUREAU	0ee4d37e36ad.tsv	18
+fr	en_couple	EN COUPLE	d0126031804c.tsv	150
+fr	en_couple	EN COUPLE	31768c225341.tsv	134
+fr	artiste	ARTISTE	bca213060f06.tsv	150
+fr	artiste	ARTISTE	b8a4bec5c55b.tsv	150
+fr	artiste	ARTISTE	f7dde16c3125.tsv	48
+fr	film_navet	FILM NAVET	a7eeee3e382d.tsv	144
+fr	comedie_musicale	COMÉDIE MUSICALE	860c1f455c98.tsv	150
+fr	comedie_musicale	COMÉDIE MUSICALE	3fb42690d39a.tsv	35
 fr	phrase_du_livre	PHRASE DU LIVRE	a502c483c092.tsv	176
 fr	phrase_du_livre	PHRASE DU LIVRE	abfbdd8725cb.tsv	176
 fr	phrase_du_livre	PHRASE DU LIVRE	93cc39ae8f37.tsv	176
@@ -39,10 +84,16 @@ fr	phrase_du_livre	PHRASE DU LIVRE	3299a427f064.tsv	176
 fr	phrase_du_livre	PHRASE DU LIVRE	d0176244b2cd.tsv	176
 fr	phrase_du_livre	PHRASE DU LIVRE	d0d7d0d8aeda.tsv	176
 fr	replique_de_film	RÉPLIQUE DE FILM	9cfdc079b33e.tsv	105
-fr	vieux_film_francais	VIEUX FILM FRANÇAIS	e10673d467a0.tsv	118
-fr	film_hollywoodien	FILM HOLLYWOODIEN	ce530b7e7032.tsv	112
+fr	vieux_film_francais	VIEUX FILM FRANÇAIS	e10673d467a0.tsv	150
+fr	vieux_film_francais	VIEUX FILM FRANÇAIS	bbdf329c4cd7.tsv	150
+fr	vieux_film_francais	VIEUX FILM FRANÇAIS	d52bd9a9bcca.tsv	35
+fr	film_hollywoodien	FILM HOLLYWOODIEN	ce530b7e7032.tsv	150
+fr	film_hollywoodien	FILM HOLLYWOODIEN	7cd2a0b10b72.tsv	150
+fr	film_hollywoodien	FILM HOLLYWOODIEN	03f16fae2992.tsv	25
 fr	blague	BLAGUE	ac584934c0fa.tsv	128
-fr	le_saviez_vous	LE SAVIEZ-VOUS	bc08605f79d3.tsv	100
+fr	le_saviez_vous	LE SAVIEZ-VOUS	bc08605f79d3.tsv	150
+fr	le_saviez_vous	LE SAVIEZ-VOUS	5c087ef42c55.tsv	150
+fr	le_saviez_vous	LE SAVIEZ-VOUS	c1e08deec8ca.tsv	83
 fr	filmographie	FILMOGRAPHIE	be232140e969.tsv	383
 fr	filmographie	FILMOGRAPHIE	7d18cbb97bea.tsv	383
 fr	filmographie	FILMOGRAPHIE	df45ffded2c8.tsv	383
@@ -51,11 +102,18 @@ fr	filmographie	FILMOGRAPHIE	ce3075b289e0.tsv	383
 fr	filmographie	FILMOGRAPHIE	687f0e1fefd7.tsv	383
 fr	filmographie	FILMOGRAPHIE	3a1635793715.tsv	383
 fr	filmographie	FILMOGRAPHIE	97446f22fe83.tsv	378
-fr	films_d_horreur	FILMS D'HORREUR	f003af0260d4.tsv	115
-fr	dans_les_transports	DANS LES TRANSPORTS	f83e83121af5.tsv	110
-fr	film_d_animation	FILM D'ANIMATION	fb275f0a8ba3.tsv	88
-fr	manga	MANGA	fbe9fcddb889.tsv	78
-fr	geek	GEEK	cf8036f9d3cf.tsv	96
+fr	films_d_horreur	FILMS D'HORREUR	f003af0260d4.tsv	150
+fr	films_d_horreur	FILMS D'HORREUR	becef293303a.tsv	136
+fr	dans_les_transports	DANS LES TRANSPORTS	f83e83121af5.tsv	150
+fr	dans_les_transports	DANS LES TRANSPORTS	2f5ac02aaf80.tsv	150
+fr	dans_les_transports	DANS LES TRANSPORTS	383690f79e22.tsv	53
+fr	film_d_animation	FILM D'ANIMATION	fb275f0a8ba3.tsv	150
+fr	film_d_animation	FILM D'ANIMATION	de16ba00670c.tsv	150
+fr	film_d_animation	FILM D'ANIMATION	4f159665a0e6.tsv	8
+fr	manga	MANGA	fbe9fcddb889.tsv	150
+fr	manga	MANGA	725257ad5b9b.tsv	89
+fr	geek	GEEK	cf8036f9d3cf.tsv	150
+fr	geek	GEEK	6005e88b6bb5.tsv	133
 fr	au_supermarche	AU SUPERMARCHÉ	d08a921ecd58.tsv	150
 fr	au_supermarche	AU SUPERMARCHÉ	6481d9e961e3.tsv	150
 fr	sport	SPORT	ffb492569331.tsv	150
