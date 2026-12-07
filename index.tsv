@@ -1,0 +1,267 @@
+fr	expression	EXPRESSION	fr_expression_1.tsv	100
+fr	proverbe	PROVERBE	fr_proverbe_1.tsv	100
+fr	dicton	DICTON	fr_dicton_1.tsv	101
+fr	citation	CITATION	fr_citation_1.tsv	101
+fr	avant_et_apres	AVANT ET APRÈS	fr_avant_et_apres_1.tsv	103
+fr	objet	OBJET	fr_objet_1.tsv	103
+fr	a_la_maison	À LA MAISON	fr_a_la_maison_1.tsv	102
+fr	en_cuisine	EN CUISINE	fr_en_cuisine_1.tsv	100
+fr	lieu	LIEU	fr_lieu_1.tsv	100
+fr	metier	MÉTIER	fr_metier_1.tsv	103
+fr	en_vacances	EN VACANCES	fr_en_vacances_1.tsv	100
+fr	personnage_celebre	PERSONNAGE CÉLÈBRE	fr_personnage_celebre_1.tsv	102
+fr	titre_de_film	TITRE DE FILM	fr_titre_de_film_1.tsv	100
+fr	film_de_louis_de_funes	FILM DE LOUIS DE FUNÈS	fr_film_de_louis_de_funes_1.tsv	115
+fr	titre_de_chanson	TITRE DE CHANSON	fr_titre_de_chanson_1.tsv	100
+fr	emission_de_tele	ÉMISSION DE TÉLÉ	fr_emission_de_tele_1.tsv	100
+fr	serie_tele	SÉRIE TÉLÉ	fr_serie_tele_1.tsv	100
+fr	titre_de_livre	TITRE DE LIVRE	fr_titre_de_livre_1.tsv	100
+fr	en_ville	EN VILLE	fr_en_ville_1.tsv	101
+fr	en_voyage	EN VOYAGE	fr_en_voyage_1.tsv	102
+fr	en_famille	EN FAMILLE	fr_en_famille_1.tsv	100
+fr	en_classe	EN CLASSE	fr_en_classe_1.tsv	102
+fr	en_musique	EN MUSIQUE	fr_en_musique_1.tsv	101
+fr	en_forme	EN FORME	fr_en_forme_1.tsv	102
+fr	en_fete	EN FÊTE	fr_en_fete_1.tsv	100
+fr	en_hiver	EN HIVER	fr_en_hiver_1.tsv	100
+fr	en_coulisses	EN COULISSES	fr_en_coulisses_1.tsv	103
+fr	au_bureau	AU BUREAU	fr_au_bureau_1.tsv	101
+fr	en_couple	EN COUPLE	fr_en_couple_1.tsv	101
+fr	artiste	ARTISTE	fr_artiste_1.tsv	100
+fr	film_navet	FILM NAVET	fr_film_navet_1.tsv	100
+fr	comedie_musicale	COMÉDIE MUSICALE	fr_comedie_musicale_1.tsv	100
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_1.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_2.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_3.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_4.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_5.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_6.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_7.tsv	176
+fr	phrase_du_livre	PHRASE DU LIVRE	fr_phrase_du_livre_8.tsv	176
+fr	replique_de_film	RÉPLIQUE DE FILM	fr_replique_de_film_1.tsv	105
+fr	vieux_film_francais	VIEUX FILM FRANÇAIS	fr_vieux_film_francais_1.tsv	118
+fr	film_hollywoodien	FILM HOLLYWOODIEN	fr_film_hollywoodien_1.tsv	112
+fr	blague	BLAGUE	fr_blague_1.tsv	128
+fr	le_saviez_vous	LE SAVIEZ-VOUS	fr_le_saviez_vous_1.tsv	100
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_1.tsv	383
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_2.tsv	383
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_3.tsv	383
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_4.tsv	383
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_5.tsv	383
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_6.tsv	383
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_7.tsv	383
+fr	filmographie	FILMOGRAPHIE	fr_filmographie_8.tsv	378
+fr	films_d_horreur	FILMS D'HORREUR	fr_films_d_horreur_1.tsv	115
+fr	dans_les_transports	DANS LES TRANSPORTS	fr_dans_les_transports_1.tsv	110
+fr	film_d_animation	FILM D'ANIMATION	fr_film_d_animation_1.tsv	88
+fr	manga	MANGA	fr_manga_1.tsv	78
+fr	geek	GEEK	fr_geek_1.tsv	96
+en	expression	PHRASE	en_expression_1.tsv	135
+en	proverbe	PROVERB	en_proverbe_1.tsv	128
+en	dicton	SAYING	en_dicton_1.tsv	129
+en	citation	QUOTE	en_citation_1.tsv	111
+en	avant_et_apres	BEFORE AND AFTER	en_avant_et_apres_1.tsv	121
+en	objet	THING	en_objet_1.tsv	133
+en	a_la_maison	AROUND THE HOUSE	en_a_la_maison_1.tsv	117
+en	en_cuisine	IN THE KITCHEN	en_en_cuisine_1.tsv	125
+en	lieu	PLACE	en_lieu_1.tsv	132
+en	metier	OCCUPATION	en_metier_1.tsv	113
+en	en_vacances	ON VACATION	en_en_vacances_1.tsv	122
+en	personnage_celebre	FAMOUS PERSON	en_personnage_celebre_1.tsv	132
+en	titre_de_film	MOVIE TITLE	en_titre_de_film_1.tsv	106
+en	titre_de_chanson	SONG TITLE	en_titre_de_chanson_1.tsv	122
+en	serie_tele	TV SHOW	en_serie_tele_1.tsv	103
+en	titre_de_livre	BOOK TITLE	en_titre_de_livre_1.tsv	121
+en	en_ville	AROUND TOWN	en_en_ville_1.tsv	97
+en	en_voyage	TRAVEL	en_en_voyage_1.tsv	95
+en	en_famille	FAMILY LIFE	en_en_famille_1.tsv	91
+en	en_classe	IN THE CLASSROOM	en_en_classe_1.tsv	98
+en	en_musique	MUSIC	en_en_musique_1.tsv	92
+en	en_forme	KEEPING FIT	en_en_forme_1.tsv	88
+en	en_fete	PARTY TIME	en_en_fete_1.tsv	101
+en	en_hiver	WINTERTIME	en_en_hiver_1.tsv	89
+en	en_coulisses	BACKSTAGE	en_en_coulisses_1.tsv	90
+en	au_bureau	AT THE OFFICE	en_au_bureau_1.tsv	94
+en	en_couple	IN LOVE	en_en_couple_1.tsv	91
+en	dans_les_transports	PUBLIC TRANSPORT	en_dans_les_transports_1.tsv	94
+en	artiste	MOVIE STAR	en_artiste_1.tsv	105
+en	comedie_musicale	MUSICAL	en_comedie_musicale_1.tsv	93
+en	film_de_louis_de_funes	COMEDY MOVIE	en_film_de_louis_de_funes_1.tsv	94
+en	film_hollywoodien	HOLLYWOOD CLASSIC	en_film_hollywoodien_1.tsv	118
+en	films_d_horreur	HORROR MOVIE	en_films_d_horreur_1.tsv	94
+en	film_d_animation	ANIMATED MOVIE	en_film_d_animation_1.tsv	102
+en	vieux_film_francais	BRITISH FILM CLASSIC	en_vieux_film_francais_1.tsv	97
+en	film_navet	BAD MOVIE	en_film_navet_1.tsv	80
+en	geek	GEEK	en_geek_1.tsv	115
+en	manga	MANGA	en_manga_1.tsv	92
+en	emission_de_tele	TV PROGRAM	en_emission_de_tele_1.tsv	102
+en	replique_de_film	QUOTE FROM A MOVIE	en_replique_de_film_1.tsv	120
+en	blague	JOKE	en_blague_1.tsv	106
+en	le_saviez_vous	DID YOU KNOW	en_le_saviez_vous_1.tsv	103
+es	expression	EXPRESIÓN	es_expression_1.tsv	114
+es	proverbe	REFRÁN	es_proverbe_1.tsv	105
+es	dicton	DICHO	es_dicton_1.tsv	93
+es	citation	CITA	es_citation_1.tsv	102
+es	avant_et_apres	ANTES Y DESPUÉS	es_avant_et_apres_1.tsv	100
+es	objet	OBJETO	es_objet_1.tsv	103
+es	a_la_maison	EN CASA	es_a_la_maison_1.tsv	106
+es	en_cuisine	EN LA COCINA	es_en_cuisine_1.tsv	103
+es	lieu	LUGAR	es_lieu_1.tsv	99
+es	metier	PROFESIÓN	es_metier_1.tsv	103
+es	en_vacances	DE VACACIONES	es_en_vacances_1.tsv	100
+es	personnage_celebre	PERSONAJE FAMOSO	es_personnage_celebre_1.tsv	110
+es	titre_de_film	TÍTULO DE PELÍCULA	es_titre_de_film_1.tsv	99
+es	titre_de_chanson	TÍTULO DE CANCIÓN	es_titre_de_chanson_1.tsv	111
+es	emission_de_tele	PROGRAMA DE TELE	es_emission_de_tele_1.tsv	98
+es	artiste	ARTISTA	es_artiste_1.tsv	96
+es	au_bureau	EN LA OFICINA	es_au_bureau_1.tsv	99
+es	blague	CHISTE	es_blague_1.tsv	96
+es	comedie_musicale	MUSICAL Y ZARZUELA	es_comedie_musicale_1.tsv	92
+es	dans_les_transports	EN EL TRANSPORTE	es_dans_les_transports_1.tsv	97
+es	en_classe	EN CLASE	es_en_classe_1.tsv	98
+es	en_coulisses	ENTRE BASTIDORES	es_en_coulisses_1.tsv	97
+es	en_couple	EN PAREJA	es_en_couple_1.tsv	98
+es	en_famille	EN FAMILIA	es_en_famille_1.tsv	101
+es	en_forme	EN FORMA	es_en_forme_1.tsv	97
+es	en_fete	DE FIESTA	es_en_fete_1.tsv	96
+es	en_hiver	EN INVIERNO	es_en_hiver_1.tsv	95
+es	en_musique	MÚSICA	es_en_musique_1.tsv	100
+es	en_ville	EN LA CIUDAD	es_en_ville_1.tsv	96
+es	en_voyage	DE VIAJE	es_en_voyage_1.tsv	96
+es	film_d_animation	PELÍCULA DE ANIMACIÓN	es_film_d_animation_1.tsv	87
+es	film_de_louis_de_funes	COMEDIA ESPAÑOLA	es_film_de_louis_de_funes_1.tsv	92
+es	film_hollywoodien	PELÍCULA DE HOLLYWOOD	es_film_hollywoodien_1.tsv	108
+es	film_navet	BODRIO DE CINE	es_film_navet_1.tsv	61
+es	films_d_horreur	PELÍCULA DE TERROR	es_films_d_horreur_1.tsv	85
+es	geek	FRIKI	es_geek_1.tsv	95
+es	le_saviez_vous	SABÍAS QUE	es_le_saviez_vous_1.tsv	103
+es	manga	MANGA Y ANIME	es_manga_1.tsv	89
+es	replique_de_film	CITA DE PELÍCULA	es_replique_de_film_1.tsv	78
+es	serie_tele	SERIE DE TELEVISIÓN	es_serie_tele_1.tsv	111
+es	titre_de_livre	TÍTULO DE LIBRO	es_titre_de_livre_1.tsv	99
+es	vieux_film_francais	CINE ESPAÑOL CLÁSICO	es_vieux_film_francais_1.tsv	108
+it	expression	ESPRESSIONE	it_expression_1.tsv	131
+it	proverbe	PROVERBIO	it_proverbe_1.tsv	101
+it	dicton	DETTO	it_dicton_1.tsv	93
+it	citation	CITAZIONE	it_citation_1.tsv	96
+it	avant_et_apres	PRIMA E DOPO	it_avant_et_apres_1.tsv	97
+it	objet	OGGETTO	it_objet_1.tsv	112
+it	a_la_maison	IN CASA	it_a_la_maison_1.tsv	106
+it	en_cuisine	IN CUCINA	it_en_cuisine_1.tsv	108
+it	lieu	LUOGO	it_lieu_1.tsv	125
+it	metier	MESTIERE	it_metier_1.tsv	141
+it	en_vacances	IN VACANZA	it_en_vacances_1.tsv	101
+it	personnage_celebre	PERSONAGGIO FAMOSO	it_personnage_celebre_1.tsv	120
+it	titre_de_film	TITOLO DI FILM	it_titre_de_film_1.tsv	109
+it	titre_de_chanson	TITOLO DI CANZONE	it_titre_de_chanson_1.tsv	106
+it	emission_de_tele	PROGRAMMA TV	it_emission_de_tele_1.tsv	90
+it	serie_tele	SERIE TV	it_serie_tele_1.tsv	97
+it	au_bureau	IN UFFICIO	it_au_bureau_1.tsv	102
+it	dans_les_transports	SUI MEZZI	it_dans_les_transports_1.tsv	99
+it	en_classe	IN CLASSE	it_en_classe_1.tsv	102
+it	en_coulisses	DIETRO LE QUINTE	it_en_coulisses_1.tsv	102
+it	en_couple	IN COPPIA	it_en_couple_1.tsv	97
+it	en_famille	IN FAMIGLIA	it_en_famille_1.tsv	97
+it	en_forme	IN FORMA	it_en_forme_1.tsv	99
+it	en_fete	IN FESTA	it_en_fete_1.tsv	98
+it	en_hiver	IN INVERNO	it_en_hiver_1.tsv	93
+it	en_musique	IN MUSICA	it_en_musique_1.tsv	104
+it	en_ville	IN CITTÀ	it_en_ville_1.tsv	100
+it	en_voyage	IN VIAGGIO	it_en_voyage_1.tsv	94
+it	artiste	ARTISTA	it_artiste_1.tsv	102
+it	vieux_film_francais	VECCHIO FILM ITALIANO	it_vieux_film_francais_1.tsv	97
+it	film_de_louis_de_funes	COMMEDIA ALL'ITALIANA	it_film_de_louis_de_funes_1.tsv	104
+it	film_hollywoodien	FILM DI HOLLYWOOD	it_film_hollywoodien_1.tsv	103
+it	films_d_horreur	FILM HORROR	it_films_d_horreur_1.tsv	81
+it	film_d_animation	FILM D'ANIMAZIONE	it_film_d_animation_1.tsv	106
+it	manga	MANGA E ANIME	it_manga_1.tsv	89
+it	geek	MONDO NERD	it_geek_1.tsv	100
+it	comedie_musicale	MUSICAL	it_comedie_musicale_1.tsv	86
+it	blague	BARZELLETTA	it_blague_1.tsv	106
+it	le_saviez_vous	LO SAPEVI	it_le_saviez_vous_1.tsv	97
+it	replique_de_film	CITAZIONE DA FILM	it_replique_de_film_1.tsv	90
+it	titre_de_livre	TITOLO DI LIBRO	it_titre_de_livre_1.tsv	100
+nl	expression	UITDRUKKING	nl_expression_1.tsv	113
+nl	proverbe	SPREEKWOORD	nl_proverbe_1.tsv	113
+nl	dicton	GEZEGDE	nl_dicton_1.tsv	100
+nl	citation	CITAAT	nl_citation_1.tsv	90
+nl	avant_et_apres	VOOR EN NA	nl_avant_et_apres_1.tsv	106
+nl	objet	VOORWERP	nl_objet_1.tsv	111
+nl	a_la_maison	IN HUIS	nl_a_la_maison_1.tsv	101
+nl	en_cuisine	IN DE KEUKEN	nl_en_cuisine_1.tsv	98
+nl	lieu	PLAATS	nl_lieu_1.tsv	116
+nl	metier	BEROEP	nl_metier_1.tsv	119
+nl	en_vacances	OP VAKANTIE	nl_en_vacances_1.tsv	106
+nl	personnage_celebre	BEKEND PERSOON	nl_personnage_celebre_1.tsv	100
+nl	titre_de_film	FILMTITEL	nl_titre_de_film_1.tsv	104
+nl	titre_de_chanson	LIEDJESTITEL	nl_titre_de_chanson_1.tsv	117
+nl	emission_de_tele	TV-PROGRAMMA	nl_emission_de_tele_1.tsv	105
+nl	blague	MOP	nl_blague_1.tsv	93
+nl	vieux_film_francais	OUDE NEDERLANDSTALIGE FILM	nl_vieux_film_francais_1.tsv	83
+nl	film_de_louis_de_funes	KOMEDIE	nl_film_de_louis_de_funes_1.tsv	80
+nl	films_d_horreur	HORRORFILM	nl_films_d_horreur_1.tsv	90
+nl	film_hollywoodien	HOLLYWOODFILM	nl_film_hollywoodien_1.tsv	107
+nl	replique_de_film	CITAAT UIT FILM	nl_replique_de_film_1.tsv	95
+nl	film_navet	FLOPFILM	nl_film_navet_1.tsv	85
+nl	film_d_animation	ANIMATIEFILM	nl_film_d_animation_1.tsv	85
+nl	serie_tele	TV-SERIE	nl_serie_tele_1.tsv	90
+nl	titre_de_livre	BOEKTITEL	nl_titre_de_livre_1.tsv	92
+nl	comedie_musicale	MUSICAL	nl_comedie_musicale_1.tsv	85
+nl	manga	MANGA	nl_manga_1.tsv	88
+nl	artiste	ARTIEST	nl_artiste_1.tsv	114
+nl	geek	GEEK	nl_geek_1.tsv	103
+nl	le_saviez_vous	WIST JE DAT	nl_le_saviez_vous_1.tsv	96
+nl	dans_les_transports	ONDERWEG	nl_dans_les_transports_1.tsv	93
+nl	en_coulisses	ACHTER DE SCHERMEN	nl_en_coulisses_1.tsv	94
+nl	en_forme	FIT EN GEZOND	nl_en_forme_1.tsv	97
+nl	en_classe	IN DE KLAS	nl_en_classe_1.tsv	99
+nl	en_ville	IN DE STAD	nl_en_ville_1.tsv	96
+nl	en_musique	MUZIEK	nl_en_musique_1.tsv	99
+nl	en_couple	SAMEN	nl_en_couple_1.tsv	93
+nl	en_voyage	OP REIS	nl_en_voyage_1.tsv	92
+nl	au_bureau	OP KANTOOR	nl_au_bureau_1.tsv	98
+nl	en_hiver	IN DE WINTER	nl_en_hiver_1.tsv	96
+nl	en_fete	FEEST	nl_en_fete_1.tsv	97
+nl	en_famille	MET DE FAMILIE	nl_en_famille_1.tsv	92
+de	expression	REDEWENDUNG	de_expression_1.tsv	135
+de	proverbe	SPRICHWORT	de_proverbe_1.tsv	114
+de	dicton	BAUERNREGEL	de_dicton_1.tsv	81
+de	citation	ZITAT	de_citation_1.tsv	98
+de	avant_et_apres	VORHER UND NACHHER	de_avant_et_apres_1.tsv	92
+de	objet	GEGENSTAND	de_objet_1.tsv	133
+de	a_la_maison	ZU HAUSE	de_a_la_maison_1.tsv	108
+de	en_cuisine	IN DER KÜCHE	de_en_cuisine_1.tsv	102
+de	lieu	ORT	de_lieu_1.tsv	109
+de	metier	BERUF	de_metier_1.tsv	108
+de	en_vacances	IM URLAUB	de_en_vacances_1.tsv	96
+de	personnage_celebre	BERÜHMTE PERSON	de_personnage_celebre_1.tsv	112
+de	titre_de_film	FILMTITEL	de_titre_de_film_1.tsv	91
+de	titre_de_chanson	LIEDTITEL	de_titre_de_chanson_1.tsv	113
+de	emission_de_tele	FERNSEHSENDUNG	de_emission_de_tele_1.tsv	90
+de	serie_tele	FERNSEHSERIE	de_serie_tele_1.tsv	91
+de	titre_de_livre	BUCHTITEL	de_titre_de_livre_1.tsv	90
+de	film_de_louis_de_funes	DEUTSCHE FILMKOMÖDIE	de_film_de_louis_de_funes_1.tsv	93
+de	vieux_film_francais	ALTER DEUTSCHER FILM	de_vieux_film_francais_1.tsv	94
+de	film_hollywoodien	HOLLYWOODFILM	de_film_hollywoodien_1.tsv	90
+de	film_navet	FILMFLOP	de_film_navet_1.tsv	81
+de	comedie_musicale	MUSICAL UND OPERETTE	de_comedie_musicale_1.tsv	91
+de	blague	SCHERZFRAGE	de_blague_1.tsv	95
+de	le_saviez_vous	SCHON GEWUSST	de_le_saviez_vous_1.tsv	95
+de	films_d_horreur	HORRORFILM	de_films_d_horreur_1.tsv	88
+de	dans_les_transports	IM VERKEHR	de_dans_les_transports_1.tsv	89
+de	film_d_animation	ANIMATIONSFILM	de_film_d_animation_1.tsv	85
+de	manga	MANGA UND ANIME	de_manga_1.tsv	88
+de	geek	NERD	de_geek_1.tsv	92
+de	en_ville	IN DER STADT	de_en_ville_1.tsv	93
+de	en_voyage	AUF REISEN	de_en_voyage_1.tsv	84
+de	en_famille	IN DER FAMILIE	de_en_famille_1.tsv	85
+de	en_classe	IN DER SCHULE	de_en_classe_1.tsv	83
+de	en_musique	MUSIK	de_en_musique_1.tsv	90
+de	en_forme	FIT UND GESUND	de_en_forme_1.tsv	84
+de	en_fete	FESTE FEIERN	de_en_fete_1.tsv	84
+de	en_hiver	IM WINTER	de_en_hiver_1.tsv	82
+de	en_coulisses	HINTER DEN KULISSEN	de_en_coulisses_1.tsv	84
+de	au_bureau	IM BÜRO	de_au_bureau_1.tsv	85
+de	en_couple	ALS PAAR	de_en_couple_1.tsv	85
+de	artiste	KÜNSTLER	de_artiste_1.tsv	87
+de	replique_de_film	ZITAT AUS FILMEN	de_replique_de_film_1.tsv	81
